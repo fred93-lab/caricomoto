@@ -1,0 +1,22 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Log e temporanei
+*.log
+*.pyc
+
+# IDE e Sistemi Operativi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# File specifici Windows/Mac
+build_windows/
+build_macos/
